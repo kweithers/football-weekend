@@ -1,0 +1,462 @@
+[
+  {
+    "home_team": "SS Lazio",
+    "away_team": "AS Roma",
+    "kickoff": "2026-12-13T11:30:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 10,
+    "category": "title",
+    "reasoning": "A massive top-of-the-table derby where 1st place Lazio leads 2nd place Roma by just three points in the title race."
+  },
+  {
+    "home_team": "Crystal Palace FC",
+    "away_team": "Manchester United FC",
+    "kickoff": "2026-12-13T19:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 9,
+    "category": "relegation",
+    "reasoning": "A high-stakes basement battle between 20th place Palace and 19th place Manchester United, both currently in the relegation zone."
+  },
+  {
+    "home_team": "Paris Saint-Germain FC",
+    "away_team": "Paris FC",
+    "kickoff": "2026-12-12T16:15:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "A Parisian derby featuring 1st place PSG in the title hunt against 3rd place Paris FC, who currently hold the final Champions League spot."
+  },
+  {
+    "home_team": "Liverpool FC",
+    "away_team": "Leeds United FC",
+    "kickoff": "2026-12-12T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "3rd place Liverpool are within six points of the lead while 5th place Leeds fight to maintain their Champions League qualification position."
+  },
+  {
+    "home_team": "Olympique Lyonnais",
+    "away_team": "Olympique de Marseille",
+    "kickoff": "2026-12-13T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 8,
+    "category": "champions_league",
+    "reasoning": "4th place Lyon (23 pts) is just one point behind the Champions League cutoff, facing 2nd place Marseille (24 pts)."
+  },
+  {
+    "home_team": "Manchester City FC",
+    "away_team": "Chelsea FC",
+    "kickoff": "2026-12-12T17:30:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "2nd place City are four points off the lead, while 7th place Chelsea (22 pts) are only one point behind the Champions League places."
+  },
+  {
+    "home_team": "Sunderland AFC",
+    "away_team": "Nottingham Forest FC",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "18th place Sunderland are inside the relegation zone, while 15th place Forest are just two points clear of danger."
+  },
+  {
+    "home_team": "Fulham FC",
+    "away_team": "Brentford FC",
+    "kickoff": "2026-12-12T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "6th place Brentford are one point away from a Champions League spot, while 16th place Fulham are only one point above the relegation zone."
+  },
+  {
+    "home_team": "US Lecce",
+    "away_team": "US Sassuolo Calcio",
+    "kickoff": "2026-12-12T17:00:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "18th place Sassuolo sit in the drop zone, trailing 15th place Lecce by only four points in a crucial relegation struggle."
+  },
+  {
+    "home_team": "Arsenal FC",
+    "away_team": "AFC Bournemouth",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "League leaders Arsenal look to maintain their gap at the top while Bournemouth (8th) sit just two points away from the top five."
+  },
+  {
+    "home_team": "Elche CF",
+    "away_team": "Sevilla FC",
+    "kickoff": "2026-12-11T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "19th place Elche are fighting for survival, while Sevilla (5th) are within five points of the Champions League cutoff."
+  },
+  {
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "RC Celta de Vigo",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "Both sides are in danger, with 16th place Celta just one point above the relegation zone and Espanyol only four points clear."
+  },
+  {
+    "home_team": "Parma Calcio 1913",
+    "away_team": "ACF Fiorentina",
+    "kickoff": "2026-12-13T17:00:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "Bottom-of-the-league Parma (8 pts) host 16th place Fiorentina (12 pts) in a direct battle to escape the bottom three."
+  },
+  {
+    "home_team": "Angers SCO",
+    "away_team": "RC Strasbourg Alsace",
+    "kickoff": "2026-12-12T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "17th place Angers (8 pts) and 14th place Strasbourg (13 pts) are both within five points of the relegation cutoff point."
+  },
+  {
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Augsburg",
+    "kickoff": "2026-12-12T14:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "League leaders Borussia Dortmund look to defend their one-point lead at the top of the Bundesliga standings."
+  },
+  {
+    "home_team": "TSG 1899 Hoffenheim",
+    "away_team": "FC Bayern M\u00fcnchen",
+    "kickoff": "2026-12-13T16:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "2nd place Bayern Munich are just one point off the top, while Hoffenheim sit just six points above the relegation playoff spot."
+  },
+  {
+    "home_team": "SV Werder Bremen",
+    "away_team": "Bayer 04 Leverkusen",
+    "kickoff": "2026-12-13T18:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "3rd place Leverkusen are within two points of the title lead, while 6th place Bremen are five points off the Champions League spots."
+  },
+  {
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SC Freiburg",
+    "kickoff": "2026-12-13T14:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "4th place Freiburg are within three points of the league lead, making every result vital in the tight German title race."
+  },
+  {
+    "home_team": "Le Havre AC",
+    "away_team": "Le Mans FC",
+    "kickoff": "2026-12-12T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "Le Havre (18th) is desperate for points at the bottom against 13th place Le Mans, who are only four points above the drop zone."
+  },
+  {
+    "home_team": "SS Lazio",
+    "away_team": "AS Roma",
+    "kickoff": "2026-12-13T11:30:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "1st place Lazio and 2nd place Roma are separated by just three points in a crucial top-of-the-table title clash."
+  },
+  {
+    "home_team": "SSC Napoli",
+    "away_team": "AC Milan",
+    "kickoff": "2026-12-13T19:45:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "title",
+    "reasoning": "4th place Milan are within three points of the title lead, while Napoli remain in the mid-table hunt."
+  },
+  {
+    "home_team": "FC Internazionale Milano",
+    "away_team": "Torino FC",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "title",
+    "reasoning": "3rd place Inter Milan (33 pts) are just three points behind the league leaders as they pursue the Scudetto."
+  },
+  {
+    "home_team": "Stade Brestois 29",
+    "away_team": "ES Troyes AC",
+    "kickoff": "2026-12-12T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "7th place Brest (21 pts) are three points from the CL spots, while 16th place Troyes are currently in the relegation zone."
+  },
+  {
+    "home_team": "Brighton & Hove Albion FC",
+    "away_team": "Everton FC",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "4th place Brighton look to cement their Champions League status against 13th place Everton."
+  },
+  {
+    "home_team": "Hull City AFC",
+    "away_team": "Tottenham Hotspur FC",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "9th place Hull (21 pts) and 10th place Spurs (20 pts) are both within three points of the 5th place Champions League spot."
+  },
+  {
+    "home_team": "Real Betis Balompi\u00e9",
+    "away_team": "Real Racing Club de Santander",
+    "kickoff": "2026-12-12T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "4th place Real Betis currently holds the final Champions League spot and needs a win to stay ahead of the chasing pack."
+  },
+  {
+    "home_team": "Stade Rennais FC 1901",
+    "away_team": "AS Monaco FC",
+    "kickoff": "2026-12-13T16:15:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "5th place Monaco (23 pts) is just one point behind the Champions League qualification zone."
+  },
+  {
+    "home_team": "Club Atl\u00e9tico de Madrid",
+    "away_team": "Valencia CF",
+    "kickoff": "2026-12-13T13:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "3rd place Atletico are secure in the CL spots for now, while Valencia are only four points clear of the relegation zone."
+  },
+  {
+    "home_team": "FC Lorient",
+    "away_team": "Lille OSC",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "6th place Lille (22 pts) are only two points behind the Champions League cutoff in a crowded Ligue 1 table."
+  },
+  {
+    "home_team": "Juventus FC",
+    "away_team": "AC Monza",
+    "kickoff": "2026-12-14T19:45:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "7th place Juventus are five points away from the CL zone, while Monza are four points clear of the bottom three."
+  },
+  {
+    "home_team": "Hamburger SV",
+    "away_team": "FC Schalke 04",
+    "kickoff": "2026-12-11T19:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Schalke sit in the relegation playoff spot (16th) and are desperate to close the gap on the teams above them."
+  },
+  {
+    "home_team": "Borussia M\u00f6nchengladbach",
+    "away_team": "Eintracht Frankfurt",
+    "kickoff": "2026-12-12T17:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Bottom-side Gladbach are in deep trouble, while Frankfurt (7th) are within five points of the Champions League places."
+  },
+  {
+    "home_team": "Cagliari Calcio",
+    "away_team": "Venezia FC",
+    "kickoff": "2026-12-12T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "17th place Venezia are only one point above the relegation zone, making this match critical for their survival hopes."
+  },
+  {
+    "home_team": "M\u00e1laga CF",
+    "away_team": "FC Barcelona",
+    "kickoff": "2026-12-12T17:30:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "A massive mismatch between 1st place Barcelona and 20th place Malaga, with vital points for both the title and relegation."
+  },
+  {
+    "home_team": "AJ Auxerre",
+    "away_team": "Toulouse FC",
+    "kickoff": "2026-12-11T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "15th place Auxerre are only one point above the relegation zone, making every home game a must-win."
+  },
+  {
+    "home_team": "Real Sociedad de F\u00fatbol",
+    "away_team": "Getafe CF",
+    "kickoff": "2026-12-13T17:30:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "17th place Getafe are only one point clear of the relegation zone as they visit 6th place Sociedad."
+  },
+  {
+    "home_team": "Levante UD",
+    "away_team": "Deportivo Alav\u00e9s",
+    "kickoff": "2026-12-12T13:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "18th place Levante are currently in the relegation zone and need a victory to climb out of the bottom three."
+  },
+  {
+    "home_team": "Ipswich Town FC",
+    "away_team": "Newcastle United FC",
+    "kickoff": "2026-12-12T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 5,
+    "category": "relegation",
+    "reasoning": "17th place Ipswich are level on points with the relegation zone and face 12th place Newcastle."
+  },
+  {
+    "home_team": "Real Madrid CF",
+    "away_team": "CA Osasuna",
+    "kickoff": "2026-12-13T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "2nd place Real Madrid look to secure their Champions League position against mid-table Osasuna."
+  },
+  {
+    "home_team": "SC Paderborn 07",
+    "away_team": "SV 07 Elversberg",
+    "kickoff": "2026-12-12T14:30:00+00:00",
+    "competition": "BL1",
+    "matchday": 13,
+    "excitement_score": 5,
+    "category": "relegation",
+    "reasoning": "13th place Paderborn are six points above the relegation zone but only one point above the survival threshold for some teams."
+  },
+  {
+    "home_team": "Coventry City FC",
+    "away_team": "Aston Villa FC",
+    "kickoff": "2026-12-13T16:30:00+00:00",
+    "competition": "PL",
+    "matchday": 15,
+    "excitement_score": 4,
+    "category": "relegation",
+    "reasoning": "14th place Coventry are three points above the relegation zone, but Villa have little to play for in 11th."
+  },
+  {
+    "home_team": "Atalanta BC",
+    "away_team": "Genoa CFC",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "competition": "SA",
+    "matchday": 15,
+    "excitement_score": 3,
+    "category": "other",
+    "reasoning": "Both teams are comfortably mid-table with no immediate threat of relegation or hope for European qualification."
+  },
+  {
+    "home_team": "Villarreal CF",
+    "away_team": "Rayo Vallecano de Madrid",
+    "kickoff": "2026-12-12T15:15:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 3,
+    "category": "other",
+    "reasoning": "Neither side is currently involved in the title, Champions League, or relegation races based on current points gaps."
+  },
+  {
+    "home_team": "Rayo Vallecano de Madrid",
+    "away_team": "Athletic Club",
+    "kickoff": "2026-12-09T19:00:00+00:00",
+    "competition": "PD",
+    "matchday": 8,
+    "excitement_score": 3,
+    "category": "other",
+    "reasoning": "A mid-table fixture with no significant impact on the major races at either end of the La Liga table."
+  },
+  {
+    "home_team": "RC Deportivo La Coru\u00f1a",
+    "away_team": "Athletic Club",
+    "kickoff": "2026-12-13T15:15:00+00:00",
+    "competition": "PD",
+    "matchday": 16,
+    "excitement_score": 3,
+    "category": "other",
+    "reasoning": "12th vs 8th in La Liga with both teams safe from relegation and distant from the Champions League spots."
+  },
+  {
+    "home_team": "OGC Nice",
+    "away_team": "Racing Club de Lens",
+    "kickoff": "2026-12-12T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 14,
+    "excitement_score": 3,
+    "category": "other",
+    "reasoning": "Both teams sit in the middle of the table with no immediate stakes regarding relegation or the top three spots."
+  }
+]
