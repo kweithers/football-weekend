@@ -1,0 +1,102 @@
+[
+  {
+    "home_team": "Crystal Palace FC",
+    "away_team": "Arsenal FC",
+    "kickoff": "2026-12-27T19:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 9,
+    "category": "title",
+    "reasoning": "League leaders Arsenal are 6 points ahead of the pack while Crystal Palace currently sits 18th in the relegation zone on goal difference."
+  },
+  {
+    "home_team": "Newcastle United FC",
+    "away_team": "Manchester City FC",
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "2nd-place Manchester City is exactly 6 points behind the leaders, while Newcastle sits only 2 points away from the top 5 Champions League spots."
+  },
+  {
+    "home_team": "Aston Villa FC",
+    "away_team": "Leeds United FC",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "A direct battle for the final Champions League spot between 5th-place Leeds and 7th-place Aston Villa, who trail them by only 2 points."
+  },
+  {
+    "home_team": "Hull City AFC",
+    "away_team": "Liverpool FC",
+    "kickoff": "2026-12-26T17:30:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "4th-place Liverpool aims to protect their Champions League standing against a Hull City side that is surprisingly only 3 points off the top 5."
+  },
+  {
+    "home_team": "Manchester United FC",
+    "away_team": "Nottingham Forest FC",
+    "kickoff": "2026-12-27T16:30:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Bottom-of-the-table Manchester United (20th) is fighting to escape the relegation zone, trailing safety by only 2 points."
+  },
+  {
+    "home_team": "Ipswich Town FC",
+    "away_team": "Brentford FC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "19th-place Ipswich is deep in the relegation battle while 6th-place Brentford is just 2 points away from a Champions League qualification spot."
+  },
+  {
+    "home_team": "Fulham FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "3rd-place Brighton is a strong Champions League contender while Fulham is 17th, sitting only 1 point above the relegation zone."
+  },
+  {
+    "home_team": "Everton FC",
+    "away_team": "Sunderland AFC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "16th-place Sunderland is in the thick of the relegation struggle, sitting just 2 points above the drop zone."
+  },
+  {
+    "home_team": "Coventry City FC",
+    "away_team": "Chelsea FC",
+    "kickoff": "2026-12-27T14:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 5,
+    "category": "relegation",
+    "reasoning": "15th-place Coventry is only 4 points clear of the relegation zone, while Chelsea remains 4 points off the top 5."
+  },
+  {
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "AFC Bournemouth",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 17,
+    "excitement_score": 3,
+    "category": "champions_league",
+    "reasoning": "Bournemouth is within 4 points of the Champions League spots, but 12th-place Tottenham currently sits in mid-table with no immediate stakes."
+  }
+]
