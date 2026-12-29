@@ -1,0 +1,492 @@
+[
+  {
+    "home_team": "Fulham FC",
+    "away_team": "Arsenal FC",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "Arsenal leads the league by 4 points while Fulham is currently in the relegation zone on goal difference."
+  },
+  {
+    "home_team": "Arsenal FC",
+    "away_team": "Ipswich Town FC",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "First-place Arsenal looks to maintain their 4-point lead against bottom-of-the-table Ipswich Town."
+  },
+  {
+    "home_team": "ACF Fiorentina",
+    "away_team": "SS Lazio",
+    "kickoff": "2027-01-02T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "Lazio holds a 5-point lead in the title race while Fiorentina is only outside the relegation zone on goal difference."
+  },
+  {
+    "home_team": "FC Internazionale Milano",
+    "away_team": "US Sassuolo Calcio",
+    "kickoff": "2027-01-03T11:30:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "Inter is within 5 points of the top spot while Sassuolo sits just 3 points above the relegation zone."
+  },
+  {
+    "home_team": "Brighton & Hove Albion FC",
+    "away_team": "Manchester United FC",
+    "kickoff": "2027-01-02T12:30:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "Brighton is within 5 points of the title while Manchester United is only 1 point above the bottom three."
+  },
+  {
+    "home_team": "Manchester City FC",
+    "away_team": "Tottenham Hotspur FC",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 8,
+    "category": "title",
+    "reasoning": "City trails the leaders by 4 points while Tottenham remains within 5 points of the Champions League spots."
+  },
+  {
+    "home_team": "Aston Villa FC",
+    "away_team": "Liverpool FC",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 8,
+    "category": "champions_league",
+    "reasoning": "A massive top-five clash with only 2 points separating these two Champions League contenders."
+  },
+  {
+    "home_team": "Paris FC",
+    "away_team": "Le Havre AC",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 8,
+    "category": "champions_league",
+    "reasoning": "Paris FC currently holds the final Champions League spot while Le Havre is 5 points from safety at the bottom."
+  },
+  {
+    "home_team": "Levante UD",
+    "away_team": "Valencia CF",
+    "kickoff": "2027-01-02T15:15:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 8,
+    "category": "relegation",
+    "reasoning": "A critical relegation derby with Levante in the bottom three and Valencia only 4 points ahead of them."
+  },
+  {
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "kickoff": "2026-12-29T20:15:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "Manchester City is 4 points off the lead while Everton is only 5 points clear of the relegation zone."
+  },
+  {
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "kickoff": "2026-12-29T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "title",
+    "reasoning": "Brighton is firmly in the title race at 5 points off first, while Tottenham is 5 points away from the top 5."
+  },
+  {
+    "home_team": "Como 1907",
+    "away_team": "US Lecce",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Como is currently level on points with the final Champions League spot while Lecce is just 1 point above relegation."
+  },
+  {
+    "home_team": "Villarreal CF",
+    "away_team": "Sevilla FC",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Both clubs are within 4 points of Real Betis in the final Champions League position."
+  },
+  {
+    "home_team": "Le Mans FC",
+    "away_team": "Olympique Lyonnais",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Lyon is just 1 point away from the Champions League spots while Le Mans is 2 points above the relegation zone."
+  },
+  {
+    "home_team": "ES Troyes AC",
+    "away_team": "Stade Rennais FC 1901",
+    "kickoff": "2027-01-02T20:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Rennes is only 1 point off the Champions League places while Troyes is 1 point above the relegation cutoff."
+  },
+  {
+    "home_team": "Manchester United FC",
+    "away_team": "Sunderland AFC",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "A high-stakes survival battle with United and Sunderland separated by only 3 points near the bottom."
+  },
+  {
+    "home_team": "Nottingham Forest FC",
+    "away_team": "Fulham FC",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "Forest is 5 points clear of the drop zone, hosting a Fulham side currently sitting in 18th place."
+  },
+  {
+    "home_team": "Brentford FC",
+    "away_team": "Crystal Palace FC",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Brentford is 2 points off the Champions League race while Palace is in the relegation zone on goal difference."
+  },
+  {
+    "home_team": "Ipswich Town FC",
+    "away_team": "Chelsea FC",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "champions_league",
+    "reasoning": "Chelsea is 2 points away from the top five while Ipswich sits at the bottom of the table."
+  },
+  {
+    "home_team": "Toulouse FC",
+    "away_team": "Angers SCO",
+    "kickoff": "2027-01-02T20:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "Toulouse is 5 points clear of Angers, who currently occupy the second-to-last relegation spot."
+  },
+  {
+    "home_team": "M\u00e1laga CF",
+    "away_team": "Elche CF",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 7,
+    "category": "relegation",
+    "reasoning": "A desperate basement battle between the bottom two clubs in the La Liga standings."
+  },
+  {
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "kickoff": "2026-12-29T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Leeds is 1 point away from the top five while Hull City trails the Champions League spots by just 3 points."
+  },
+  {
+    "home_team": "Liverpool FC",
+    "away_team": "Coventry City FC",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Liverpool is in the top 4 while Coventry is only 3 points above the relegation zone."
+  },
+  {
+    "home_team": "Chelsea FC",
+    "away_team": "Newcastle United FC",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Both teams are within 3 points of the Champions League cutoff in a congested middle table."
+  },
+  {
+    "home_team": "AFC Bournemouth",
+    "away_team": "Aston Villa FC",
+    "kickoff": "2027-01-02T17:30:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Aston Villa currently holds the 5th spot, the final Champions League position in the Premier League."
+  },
+  {
+    "home_team": "Coventry City FC",
+    "away_team": "Brentford FC",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Brentford is 2 points off the Champions League places while Coventry is 3 points above relegation."
+  },
+  {
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "FC Barcelona",
+    "kickoff": "2027-01-02T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "other",
+    "reasoning": "League leaders Barcelona hold an 8-point lead and are not currently threatened by the 6-point title race rule."
+  },
+  {
+    "home_team": "Real Madrid CF",
+    "away_team": "Getafe CF",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Real Madrid is secure in the top 4 while Getafe is only 3 points above the relegation zone."
+  },
+  {
+    "home_team": "Real Betis Balompi\u00e9",
+    "away_team": "Deportivo Alav\u00e9s",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Betis holds the final Champions League spot by a 2-point margin over Sevilla."
+  },
+  {
+    "home_team": "Rayo Vallecano de Madrid",
+    "away_team": "Club Atl\u00e9tico de Madrid",
+    "kickoff": "2027-01-02T13:00:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Atletico is 7 points clear in 3rd place, maintaining their position in the Champions League race."
+  },
+  {
+    "home_team": "AS Roma",
+    "away_team": "Frosinone Calcio",
+    "kickoff": "2027-01-02T17:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Roma is in the final Champions League spot while Frosinone is 6 points behind them."
+  },
+  {
+    "home_team": "AC Monza",
+    "away_team": "AC Milan",
+    "kickoff": "2027-01-02T19:45:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "AC Milan is comfortably in 3rd place but 7 points adrift of the league leaders."
+  },
+  {
+    "home_team": "Cagliari Calcio",
+    "away_team": "Genoa CFC",
+    "kickoff": "2027-01-02T11:30:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Both teams are 5 points above the relegation zone, making this a pivotal match for safety."
+  },
+  {
+    "home_team": "Torino FC",
+    "away_team": "Venezia FC",
+    "kickoff": "2027-01-02T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Venezia is currently in the relegation zone, while Torino is 7 points above the drop."
+  },
+  {
+    "home_team": "Udinese Calcio",
+    "away_team": "Atalanta BC",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Udinese is in the relegation zone on goal difference while Atalanta is in mid-table."
+  },
+  {
+    "home_team": "RC Celta de Vigo",
+    "away_team": "RC Deportivo La Coru\u00f1a",
+    "kickoff": "2027-01-03T20:00:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Celta de Vigo is only 1 point above the relegation zone heading into this fixture."
+  },
+  {
+    "home_team": "Crystal Palace FC",
+    "away_team": "AFC Bournemouth",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 6,
+    "category": "relegation",
+    "reasoning": "Crystal Palace is in the bottom three and needs a result to move toward safety."
+  },
+  {
+    "home_team": "AS Monaco FC",
+    "away_team": "OGC Nice",
+    "kickoff": "2027-01-02T20:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Monaco is only 1 point behind Paris FC for the final Champions League qualification spot."
+  },
+  {
+    "home_team": "FC Lorient",
+    "away_team": "AJ Auxerre",
+    "kickoff": "2027-01-02T20:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Lorient is 2 points off the Champions League places while Auxerre sits in the relegation zone."
+  },
+  {
+    "home_team": "Lille OSC",
+    "away_team": "RC Strasbourg Alsace",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Lille is within 2 points of the Champions League spots while Strasbourg is on the relegation line."
+  },
+  {
+    "home_team": "Stade Brestois 29",
+    "away_team": "Olympique de Marseille",
+    "kickoff": "2027-01-02T16:00:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 6,
+    "category": "champions_league",
+    "reasoning": "Marseille is 3 points clear in the Champions League race while Brest remains 3 points behind the cutoff."
+  },
+  {
+    "home_team": "Leeds United FC",
+    "away_team": "Everton FC",
+    "kickoff": "2027-01-01T20:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "Leeds is 1 point away from the top 5, while Everton is 5 points above the relegation zone."
+  },
+  {
+    "home_team": "Newcastle United FC",
+    "away_team": "Nottingham Forest FC",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "competition": "PL",
+    "matchday": 18,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "Newcastle is 3 points off the Champions League places while Forest is 5 points above relegation."
+  },
+  {
+    "home_team": "Sunderland AFC",
+    "away_team": "Hull City AFC",
+    "kickoff": "2027-01-02T15:00:00+00:00",
+    "competition": "PL",
+    "matchday": 19,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "Hull is 3 points off the top five while Sunderland is 4 points clear of the relegation zone."
+  },
+  {
+    "home_team": "Racing Club de Lens",
+    "away_team": "Paris Saint-Germain FC",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "competition": "FL1",
+    "matchday": 15,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "PSG is cruising at the top while Lens is 4 points away from the Champions League places."
+  },
+  {
+    "home_team": "Real Racing Club de Santander",
+    "away_team": "Athletic Club",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 5,
+    "category": "champions_league",
+    "reasoning": "Athletic Club is 4 points away from the Champions League spots."
+  },
+  {
+    "home_team": "Parma Calcio 1913",
+    "away_team": "SSC Napoli",
+    "kickoff": "2027-01-03T17:00:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 5,
+    "category": "relegation",
+    "reasoning": "Parma is at the bottom of the table, while Napoli is currently in a mid-table position."
+  },
+  {
+    "home_team": "Bologna FC 1909",
+    "away_team": "Juventus FC",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "competition": "SA",
+    "matchday": 17,
+    "excitement_score": 4,
+    "category": "champions_league",
+    "reasoning": "Juventus is 6 points behind the Champions League spots, leaving them just outside the high-stakes range."
+  },
+  {
+    "home_team": "Real Sociedad de F\u00fatbol",
+    "away_team": "CA Osasuna",
+    "kickoff": "2027-01-02T17:30:00+00:00",
+    "competition": "PD",
+    "matchday": 18,
+    "excitement_score": 4,
+    "category": "champions_league",
+    "reasoning": "Real Sociedad is 6 points away from the Champions League spots while Osasuna is in mid-table."
+  }
+]
